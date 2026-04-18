@@ -8,6 +8,6 @@
         "s9e/text-formatter": "^2.3"
     },
     "require-dev": {
-        "phpunit/phpunit": "^8.4"
+        "phpunit/phpunit": "^12.5"
     }
 }
